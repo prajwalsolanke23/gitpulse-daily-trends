@@ -2,33 +2,32 @@
 
 Automated daily archive of trending GitHub repositories, updated every day at **9:30 AM IST** via GitHub Actions.
 
-## Today's Trending Repositories (2026-12-04)
+## Today's Trending Repositories (2026-12-05)
 
-*Last updated: 2026-12-04 10:22 IST — [View full 2026-12-04 snapshot](archive/2026-12-04.md)*
+*Last updated: 2026-12-05 18:13 IST — [View full 2026-12-05 snapshot](archive/2026-12-05.md)*
 
 | # | Repository | Stars (24h / Total) | Language | Summary |
 |---|---|---|---|---|
-| 1 | [`elementalsouls/Claude-BugHunter`](https://github.com/elementalsouls/Claude-BugHunter) | +1,422 / 34,645 | Python | Sponsor Star elementalsouls / Claude-BugHunter A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. |
-| 2 | [`obra/superpowers`](https://github.com/obra/superpowers) | +904 / 332,371 | Shell | Sponsor Star obra / superpowers An agentic skills framework & software development methodology that works. |
-| 3 | [`HKUDS/CLI-Anything`](https://github.com/HKUDS/CLI-Anything) | +585 / 70,665 | Python | Star HKUDS / CLI-Anything "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
-| 4 | [`jingyaogong/minimind`](https://github.com/jingyaogong/minimind) | +513 / 75,380 | Python | Star jingyaogong / minimind 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
-| 5 | [`cursor/plugins`](https://github.com/cursor/plugins) | +290 / 21,431 | TypeScript | Star cursor / plugins Cursor plugin specification and official plugins |
-| 6 | [`firecrawl/firecrawl`](https://github.com/firecrawl/firecrawl) | +966 / 216,407 | TypeScript | Star firecrawl / firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. |
-| 7 | [`nginx/nginx`](https://github.com/nginx/nginx) | +119 / 34,377 | C | Star nginx / nginx The official NGINX Open Source repository. |
-| 8 | [`openvinotoolkit/openvino`](https://github.com/openvinotoolkit/openvino) | +126 / 13,768 | C++ | Star openvinotoolkit / openvino OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
-| 9 | [`cathrynlavery/diagram-design`](https://github.com/cathrynlavery/diagram-design) | +759 / 78,694 | HTML | Sponsor Star cathrynlavery / diagram-design Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. |
-| 10 | [`mvanhorn/last30days-skill`](https://github.com/mvanhorn/last30days-skill) | +689 / 80,341 | Python | Star mvanhorn / last30days-skill The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
-| 11 | [`google-labs-code/stitch-skills`](https://github.com/google-labs-code/stitch-skills) | +490 / 16,216 | TypeScript | Star google-labs-code / stitch-skills A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. |
-| 12 | [`mjmirza/app-store-compliance`](https://github.com/mjmirza/app-store-compliance) | +402 / 11,025 | Shell | Sponsor Star mjmirza / app-store-compliance Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. |
-| 13 | [`Tracer-Cloud/opensre`](https://github.com/Tracer-Cloud/opensre) | +365 / 18,082 | Python | Star Tracer-Cloud / opensre The open-source agent for CI/CD reliability. |
-| 14 | [`toeverything/AFFiNE`](https://github.com/toeverything/AFFiNE) | +446 / 82,218 | TypeScript | Sponsor Star toeverything / AFFiNE There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. |
-| 15 | [`XiaoYouChR/Ghost-Downloader-3`](https://github.com/XiaoYouChR/Ghost-Downloader-3) | +833 / 24,400 | Python | Star XiaoYouChR / Ghost-Downloader-3 The only downloader you need. 下载器的集大成者。 |
-| 16 | [`zhouxiaoka/autoclip`](https://github.com/zhouxiaoka/autoclip) | +694 / 21,711 | Python | Star zhouxiaoka / autoclip AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 |
+| 1 | [`Infisical/infisical`](https://github.com/Infisical/infisical) | +513 / 31,621 | TypeScript | Sponsor Star Infisical / infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
+| 2 | [`jundot/omlx`](https://github.com/jundot/omlx) | +75 / 24,321 | Python | Star jundot / omlx LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar |
+| 3 | [`unslothai/unsloth`](https://github.com/unslothai/unsloth) | +175 / 80,976 | Python | Sponsor Star unslothai / unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
+| 4 | [`mattpocock/skills`](https://github.com/mattpocock/skills) | +1,117 / 340,021 | Shell | Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory. |
+| 5 | [`bitcoin/bitcoin`](https://github.com/bitcoin/bitcoin) | +309 / 91,175 | C++ | Star bitcoin / bitcoin Bitcoin Core integration/staging tree |
+| 6 | [`Niko1221/Strata`](https://github.com/Niko1221/Strata) | +787 / 51,476 | C++ | Sponsor Star Niko1221 / Strata Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
+| 7 | [`ggml-org/llama.cpp`](https://github.com/ggml-org/llama.cpp) | +169 / 137,414 | C++ | Star ggml-org / llama.cpp LLM inference in C/C++ |
+| 8 | [`cursor/plugins`](https://github.com/cursor/plugins) | +276 / 21,777 | TypeScript | Star cursor / plugins Cursor plugin specification and official plugins |
+| 9 | [`thesysdev/openui`](https://github.com/thesysdev/openui) | +969 / 17,711 | TypeScript | Star thesysdev / openui The Open Standard for Generative UI |
+| 10 | [`Alishahryar1/free-claude-code`](https://github.com/Alishahryar1/free-claude-code) | +388 / 76,882 | Python | Star Alishahryar1 / free-claude-code Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) |
+| 11 | [`figma/mcp-server-guide`](https://github.com/figma/mcp-server-guide) | +7 / 2,296 | Python | Star figma / mcp-server-guide A guide on how to use the Figma MCP server |
+| 12 | [`ChromeDevTools/chrome-devtools-mcp`](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +346 / 60,790 | TypeScript | Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents |
+| 13 | [`VoltAgent/awesome-design-md`](https://github.com/VoltAgent/awesome-design-md) | +687 / 134,047 | Unknown | Sponsor Star VoltAgent / awesome-design-md A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. |
+| 14 | [`ArnasDon/wacrm`](https://github.com/ArnasDon/wacrm) | +156 / 3,077 | TypeScript | Star ArnasDon / wacrm Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. |
 
 ## Historical Archive
 
 | Date | Snapshot |
 |---|---|
+| 2026-12-05 | [2026-12-05.md](archive/2026-12-05.md) |
 | 2026-12-04 | [2026-12-04.md](archive/2026-12-04.md) |
 | 2026-12-03 | [2026-12-03.md](archive/2026-12-03.md) |
 | 2026-12-01 | [2026-12-01.md](archive/2026-12-01.md) |
