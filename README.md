@@ -2,33 +2,39 @@
 
 Automated daily archive of trending GitHub repositories, updated every day at **9:30 AM IST** via GitHub Actions.
 
-## Today's Trending Repositories (2026-12-07)
+## Today's Trending Repositories (2026-12-08)
 
-*Last updated: 2026-12-07 19:50 IST — [View full 2026-12-07 snapshot](archive/2026-12-07.md)*
+*Last updated: 2026-12-08 20:28 IST — [View full 2026-12-08 snapshot](archive/2026-12-08.md)*
 
 | # | Repository | Stars (24h / Total) | Language | Summary |
 |---|---|---|---|---|
-| 1 | [`RinDig/icm-architect`](https://github.com/RinDig/icm-architect) | +1,292 / 8,076 | Python | Star RinDig / icm-architect Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
-| 2 | [`Niko1221/Strata`](https://github.com/Niko1221/Strata) | +2,847 / 55,608 | C++ | Sponsor Star Niko1221 / Strata Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
-| 3 | [`bitcoin/bitcoin`](https://github.com/bitcoin/bitcoin) | +573 / 91,981 | C++ | Star bitcoin / bitcoin Bitcoin Core integration/staging tree |
-| 4 | [`thesysdev/openui`](https://github.com/thesysdev/openui) | +1,306 / 20,143 | TypeScript | Star thesysdev / openui The Open Standard for Generative UI |
-| 5 | [`Infisical/infisical`](https://github.com/Infisical/infisical) | +582 / 32,890 | TypeScript | Sponsor Star Infisical / infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
-| 6 | [`jesdga95/basalt`](https://github.com/jesdga95/basalt) | +304 / 3,823 | C++ | Sponsor Star jesdga95 / basalt Local inference engine optimized for NVIDIA Blackwell |
-| 7 | [`magnitudedev/magnitude`](https://github.com/magnitudedev/magnitude) | +1,026 / 11,190 | Rust | Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
-| 8 | [`unslothai/unsloth`](https://github.com/unslothai/unsloth) | +483 / 81,944 | Python | Sponsor Star unslothai / unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
-| 9 | [`jundot/omlx`](https://github.com/jundot/omlx) | +305 / 24,930 | Python | Star jundot / omlx LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar |
-| 10 | [`lukasz-madon/awesome-remote-job`](https://github.com/lukasz-madon/awesome-remote-job) | +1,076 / 53,660 | Unknown | Star lukasz-madon / awesome-remote-job A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python |
-| 11 | [`flectar/mail`](https://github.com/flectar/mail) | +268 / 2,622 | Rust | Sponsor Star flectar / mail Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle. |
-| 12 | [`jackwener/OpenCLI`](https://github.com/jackwener/OpenCLI) | +138 / 31,993 | JavaScript | Sponsor Star jackwener / OpenCLI Make Any Website into CLI & Use your logged-in browser by AI agent. |
-| 13 | [`ChromeDevTools/chrome-devtools-mcp`](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +432 / 61,630 | TypeScript | Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents |
-| 14 | [`avelino/awesome-go`](https://github.com/avelino/awesome-go) | +210 / 198,037 | Go | Sponsor Star avelino / awesome-go A curated list of awesome Go frameworks, libraries and software |
-| 15 | [`tt-a1i/archify`](https://github.com/tt-a1i/archify) | +713 / 104,979 | JavaScript | Star tt-a1i / archify Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. |
-| 16 | [`BitterSecurity/Decepticon`](https://github.com/BitterSecurity/Decepticon) | +751 / 8,267 | Python | Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team |
+| 1 | [`ChromeDevTools/chrome-devtools-mcp`](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +400 / 62,066 | TypeScript | Star ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents |
+| 2 | [`helm/helm`](https://github.com/helm/helm) | +17 / 30,668 | Go | Star helm / helm The Kubernetes Package Manager |
+| 3 | [`RinDig/icm-architect`](https://github.com/RinDig/icm-architect) | +1,704 / 9,720 | Python | Star RinDig / icm-architect Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
+| 4 | [`ruvnet/ruflo`](https://github.com/ruvnet/ruflo) | +135 / 83,246 | TypeScript | Star ruvnet / ruflo 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated |
+| 5 | [`prettier/prettier`](https://github.com/prettier/prettier) | +17 / 52,564 | JavaScript | Sponsor Star prettier / prettier Prettier is an opinionated code formatter. |
+| 6 | [`fluxcd/flux2`](https://github.com/fluxcd/flux2) | +5 / 8,621 | Go | Star fluxcd / flux2 Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. |
+| 7 | [`rohitg00/ai-engineering-from-scratch`](https://github.com/rohitg00/ai-engineering-from-scratch) | +219 / 82,224 | Python | Sponsor Star rohitg00 / ai-engineering-from-scratch Learn AI Engineering! Learn it. Build it. Ship it for others. |
+| 8 | [`thesysdev/openui`](https://github.com/thesysdev/openui) | +1,182 / 21,256 | TypeScript | Star thesysdev / openui The Open Standard for Generative UI |
+| 9 | [`elastic/elasticsearch`](https://github.com/elastic/elasticsearch) | +40 / 79,029 | Java | Star elastic / elasticsearch Free and Open Source, Distributed, RESTful Search Engine |
+| 10 | [`nodejs/node`](https://github.com/nodejs/node) | +79 / 123,686 | JavaScript | Sponsor Star nodejs / node Node.js JavaScript runtime ✨🐢🚀✨ |
+| 11 | [`magnitudedev/magnitude`](https://github.com/magnitudedev/magnitude) | +1,416 / 12,622 | Rust | Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| 12 | [`BitterSecurity/Decepticon`](https://github.com/BitterSecurity/Decepticon) | +713 / 8,984 | Python | Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team |
+| 13 | [`unslothai/unsloth`](https://github.com/unslothai/unsloth) | +464 / 82,398 | Python | Sponsor Star unslothai / unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
+| 14 | [`rancher/rancher`](https://github.com/rancher/rancher) | +2 / 26,156 | Go | Star rancher / rancher Complete container management platform |
+| 15 | [`goharbor/harbor`](https://github.com/goharbor/harbor) | +22 / 29,929 | Go | Star goharbor / harbor Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing. |
+| 16 | [`zeux/meshoptimizer`](https://github.com/zeux/meshoptimizer) | +60 / 9,244 | C++ | Star zeux / meshoptimizer Mesh optimization library that makes meshes smaller and faster to render |
+| 17 | [`jesdga95/basalt`](https://github.com/jesdga95/basalt) | +616 / 4,436 | C++ | Sponsor Star jesdga95 / basalt Local inference engine optimized for NVIDIA Blackwell |
+| 18 | [`prometheus/prometheus`](https://github.com/prometheus/prometheus) | +42 / 68,333 | Go | Star prometheus / prometheus The Prometheus monitoring system and time series database. |
+| 19 | [`grafana/loki`](https://github.com/grafana/loki) | +28 / 29,441 | Go | Star grafana / loki Like Prometheus, but for logs. |
+| 20 | [`jackwener/OpenCLI`](https://github.com/jackwener/OpenCLI) | +576 / 32,608 | JavaScript | Sponsor Star jackwener / OpenCLI Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. |
+| 21 | [`andrewyng/openworker`](https://github.com/andrewyng/openworker) | +241 / 22,057 | Python | No description provided. |
 
 ## Historical Archive
 
 | Date | Snapshot |
 |---|---|
+| 2026-12-08 | [2026-12-08.md](archive/2026-12-08.md) |
 | 2026-12-07 | [2026-12-07.md](archive/2026-12-07.md) |
 | 2026-12-06 | [2026-12-06.md](archive/2026-12-06.md) |
 | 2026-12-05 | [2026-12-05.md](archive/2026-12-05.md) |
