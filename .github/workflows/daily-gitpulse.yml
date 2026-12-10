@@ -2,8 +2,8 @@ name: Daily GitPulse Trends
 
 on:
   schedule:
-    # 04:00 UTC = 09:30 AM IST daily
-    - cron: "0 4 * * *"
+    # 04:17 UTC = 09:47 AM IST daily (off the hour to reduce GitHub cron congestion delays)
+    - cron: "17 4 * * *"
   workflow_dispatch:
 
 permissions:
