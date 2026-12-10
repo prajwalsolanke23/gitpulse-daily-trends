@@ -144,7 +144,7 @@ def update_readme(today_str: str, now_str: str, trending: list[dict[str, str]]) 
 
     readme = (
         "# GitPulse Daily Trends\n\n"
-        "Automated daily archive of trending GitHub repositories, updated every day at **9:30 AM IST** via GitHub Actions.\n\n"
+        "Automated daily archive of trending GitHub repositories, updated every day at **9:47 AM IST** via GitHub Actions.\n\n"
         f"## Today's Trending Repositories ({today_str})\n\n"
         f"*Last updated: {now_str} IST — [View full {today_str} snapshot](archive/{today_str}.md)*\n\n"
         f"{render_table(trending)}\n\n"
