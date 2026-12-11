@@ -1,0 +1,1 @@
+GitPulse Daily Trends: an automated daily archive of trending GitHub repositories, updated every day at 9:30 AM IST via GitHub Actions. 12 trending today — full snapshot in archive/.
