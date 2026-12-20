@@ -2,30 +2,32 @@
 
 Automated daily archive of trending GitHub repositories, updated every day at **9:30 AM IST** via GitHub Actions.
 
-## Today's Trending Repositories (2026-12-19)
+## Today's Trending Repositories (2026-12-20)
 
-*Last updated: 2026-12-19 15:12 IST — [View full 2026-12-19 snapshot](archive/2026-12-19.md)*
+*Last updated: 2026-12-20 15:17 IST — [View full 2026-12-20 snapshot](archive/2026-12-20.md)*
 
 | # | Repository | Stars (24h / Total) | Language | Summary |
 |---|---|---|---|---|
-| 1 | [`mattpocock/skills`](https://github.com/mattpocock/skills) | +1,243 / 352,448 | Shell | Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory. |
-| 2 | [`Leonxlnx/cinetic`](https://github.com/Leonxlnx/cinetic) | +677 / 4,483 | TypeScript | Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent. |
-| 3 | [`openai/plugins`](https://github.com/openai/plugins) | +1,136 / 12,160 | JavaScript | Star openai / plugins OpenAI Plugins |
-| 4 | [`php/php-src`](https://github.com/php/php-src) | +24 / 42,012 | C | Star php / php-src The PHP Interpreter |
-| 5 | [`google-gemini/gemini-skills`](https://github.com/google-gemini/gemini-skills) | +718 / 6,740 | Python | Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions |
-| 6 | [`commaai/openpilot`](https://github.com/commaai/openpilot) | +719 / 65,964 | Python | Star commaai / openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. |
-| 7 | [`shanraisshan/claude-code-best-practice`](https://github.com/shanraisshan/claude-code-best-practice) | +1,184 / 73,879 | HTML | Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect |
-| 8 | [`obra/superpowers`](https://github.com/obra/superpowers) | +712 / 340,628 | Shell | Sponsor Star obra / superpowers An agentic skills framework & software development methodology that works. |
-| 9 | [`unitycatalog/unitycatalog`](https://github.com/unitycatalog/unitycatalog) | +68 / 4,154 | Java | Star unitycatalog / unitycatalog Open, Multi-modal Catalog for Data & AI |
-| 10 | [`fastrepl/anarlog`](https://github.com/fastrepl/anarlog) | +24 / 10,765 | Rust | Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
-| 11 | [`aquasecurity/trivy`](https://github.com/aquasecurity/trivy) | +323 / 41,186 | Go | Star aquasecurity / trivy Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more |
-| 12 | [`vllm-project/vllm-ascend`](https://github.com/vllm-project/vllm-ascend) | +22 / 3,536 | Python | Sponsor Star vllm-project / vllm-ascend Community maintained hardware plugin for vLLM on Huawei Ascend |
-| 13 | [`NVIDIA/physicsnemo`](https://github.com/NVIDIA/physicsnemo) | +38 / 3,919 | Python | Star NVIDIA / physicsnemo PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models |
+| 1 | [`google/GNM`](https://github.com/google/GNM) | +351 / 3,413 | Python | Star google / GNM An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| 2 | [`Leonxlnx/cinetic`](https://github.com/Leonxlnx/cinetic) | +1,319 / 5,837 | TypeScript | Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent. |
+| 3 | [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills) | +91 / 52,374 | Python | Sponsor Star sickn33 / agentic-awesome-skills 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
+| 4 | [`HiveForensics-AI/knolo-core`](https://github.com/HiveForensics-AI/knolo-core) | +21 / 576 | JavaScript | Sponsor Star HiveForensics-AI / knolo-core The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. |
+| 5 | [`mattpocock/skills`](https://github.com/mattpocock/skills) | +1,170 / 353,362 | Shell | Sponsor Star mattpocock / skills Skills for Real Engineers. Straight from my .agents directory. |
+| 6 | [`commaai/openpilot`](https://github.com/commaai/openpilot) | +382 / 66,308 | Python | Star commaai / openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. |
+| 7 | [`fastrepl/anarlog`](https://github.com/fastrepl/anarlog) | +595 / 11,291 | Rust | Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
+| 8 | [`NVIDIA/physicsnemo`](https://github.com/NVIDIA/physicsnemo) | +304 / 4,235 | Python | Star NVIDIA / physicsnemo PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models |
+| 9 | [`antirez/ds4`](https://github.com/antirez/ds4) | +77 / 24,934 | C | Star antirez / ds4 DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
+| 10 | [`0x4m4/hexstrike-ai`](https://github.com/0x4m4/hexstrike-ai) | +299 / 15,961 | Python | Star 0x4m4 / hexstrike-ai HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. |
+| 11 | [`seemoo-lab/openhaystack`](https://github.com/seemoo-lab/openhaystack) | +128 / 15,117 | Swift | Star seemoo-lab / openhaystack Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network. |
+| 12 | [`immich-app/immich`](https://github.com/immich-app/immich) | +165 / 122,551 | TypeScript | Star immich-app / immich High performance self-hosted photo and video management solution. |
+| 13 | [`google-gemini/gemini-skills`](https://github.com/google-gemini/gemini-skills) | +464 / 7,290 | Python | Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions |
+| 14 | [`HKUDS/Vibe-Trading`](https://github.com/HKUDS/Vibe-Trading) | +78 / 40,916 | Python | Star HKUDS / Vibe-Trading "Vibe-Trading: Your Personal Trading Agent" |
 
 ## Historical Archive
 
 | Date | Snapshot |
 |---|---|
+| 2026-12-20 | [2026-12-20.md](archive/2026-12-20.md) |
 | 2026-12-19 | [2026-12-19.md](archive/2026-12-19.md) |
 | 2026-12-18 | [2026-12-18.md](archive/2026-12-18.md) |
 | 2026-12-17 | [2026-12-17.md](archive/2026-12-17.md) |
